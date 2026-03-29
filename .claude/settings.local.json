@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(wc -l \"/Users/mingjiexing/Desktop/訓練資料/反家暴资料整合/pdf_treatment/kb_final_v2/支持性回应与基础认知库/\"*.md)",
+      "Bash(wc -l \"/Users/mingjiexing/Desktop/訓練資料/反家暴资料整合/pdf_treatment/kb_final_v2/安全与行动资源库/\"*.md)",
+      "Bash(wc -l \"/Users/mingjiexing/Desktop/訓練資料/反家暴资料整合/pdf_treatment/kb_final_v2/法律与文书库/\"*.md)",
+      "Bash(python3 -c \"import pdfplumber; print\\(''pdfplumber ok''\\)\")",
+      "Bash(python3 -c \"import PyPDF2; print\\(''PyPDF2 ok''\\)\")",
+      "Bash(python3 -c \"import ebooklib; print\\(''ebooklib ok''\\)\")",
+      "Bash(python3 -c \"import fitz; print\\(''fitz ok''\\)\")",
+      "Bash(pip3 install:*)",
+      "Bash(python3:*)"
+    ]
+  }
+}

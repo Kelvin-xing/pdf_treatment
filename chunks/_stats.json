@@ -1,0 +1,62 @@
+[
+  {
+    "book": "不原谅也没关系",
+    "chunks": 58,
+    "avg_chars": 1916,
+    "min_chars": 1310,
+    "max_chars": 2727,
+    "total_chars": 111132,
+    "avg_quality": 0.83,
+    "low_quality_chunks": 3
+  },
+  {
+    "book": "创伤与复原",
+    "chunks": 111,
+    "avg_chars": 1833,
+    "min_chars": 803,
+    "max_chars": 2844,
+    "total_chars": 203498,
+    "avg_quality": 0.88,
+    "low_quality_chunks": 1
+  },
+  {
+    "book": "动机式访谈法",
+    "chunks": 294,
+    "avg_chars": 1167,
+    "min_chars": 800,
+    "max_chars": 2853,
+    "total_chars": 342977,
+    "avg_quality": 0.77,
+    "low_quality_chunks": 8
+  },
+  {
+    "book": "助人技术",
+    "chunks": 298,
+    "avg_chars": 1051,
+    "min_chars": 800,
+    "max_chars": 2848,
+    "total_chars": 313325,
+    "avg_quality": 0.83,
+    "low_quality_chunks": 5
+  },
+  {
+    "book": "身体从未忘记",
+    "chunks": 160,
+    "avg_chars": 1856,
+    "min_chars": 849,
+    "max_chars": 2634,
+    "total_chars": 296973,
+    "avg_quality": 0.84,
+    "low_quality_chunks": 3
+  },
+  {
+    "book": "辩证行为疗法",
+    "chunks": 128,
+    "avg_chars": 1017,
+    "min_chars": 800,
+    "max_chars": 2590,
+    "total_chars": 130197,
+    "avg_quality": 0.86,
+    "low_quality_chunks": 0
+  }
+]
